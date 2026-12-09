@@ -8,9 +8,6 @@
   <a href="https://www.linkedin.com/in/akhdan-robbani">
     <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=5EEAD4" alt="LinkedIn" />
   </a>
-  <a href="https://github.com/Akhdanre">
-    <img src="https://img.shields.io/badge/GitHub-0D1117?style=for-the-badge&logo=github&logoColor=5EEAD4" alt="GitHub" />
-  </a>
   <a href="https://wakatime.com/@AkhdanRe">
     <img src="https://img.shields.io/badge/WakaTime-0D1117?style=for-the-badge&logo=wakatime&logoColor=5EEAD4" alt="WakaTime" />
   </a>
@@ -81,3 +78,11 @@
     </td>
   </tr>
 </table>
+
+<br>
+
+### GitHub Metrics
+
+<div align="center">
+  <img src="./assets/stats.svg" alt="GitHub Overview & Language Distribution" width="100%" />
+</div>
